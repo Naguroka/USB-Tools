@@ -1,0 +1,11 @@
+# Project files
+*.log
+usb_log.txt
+
+# Virtual environments
+.venv/
+venv/
+
+# OS
+Thumbs.db
+.DS_Store
